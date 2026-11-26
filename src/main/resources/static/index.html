@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section>
+      <h1>Контакты</h1>
+      <div class="list" id="contacts"></div>
+      <button class="new" id="new-contact" type="button">Новый контакт</button>
+    </section>
+    <section>
+      <form id="contact-form" hidden>
+        <h2 id="form-title">Новый контакт</h2>
+        <label>Имя <input name="name" required maxlength="100"></label>
+        <label>Электронная почта <input name="email" type="email" required maxlength="254"></label>
+        <label>Телефон <input name="phone" type="tel" required maxlength="25"></label>
+        <button type="submit" id="save-contact">Создать контакт</button>
+        <button class="delete" id="delete-contact" type="button" hidden>Удалить контакт</button>
+        <button class="cancel" id="cancel" type="button">Отмена</button>
+      </form>
+      <p class="error" id="error" role="alert"></p>
+    </section>
+  </main>
+</body>
+</html>
